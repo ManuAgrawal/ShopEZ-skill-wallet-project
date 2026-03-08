@@ -1,0 +1,28 @@
+/* Global styles specific to the Admin section overriding main site */
+.admin-root {
+  min-height: 100vh;
+  background-color: #12151e;
+  font-family: 'Inter', sans-serif;
+  color: #e2e8f0;
+}
+
+.admin-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 32px;
+}
+
+/* Base custom forms and inputs for admin UI */
+.admin-card {
+  background-color: #1e2330;
+  border-radius: 8px;
+  padding: 32px;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.admin-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #f8fafc;
+  margin-bottom: 24px;
+}

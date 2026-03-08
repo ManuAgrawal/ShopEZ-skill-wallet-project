@@ -1,0 +1,143 @@
+.admin-products-layout {
+  display: flex;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin-sidebar {
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.sidebar-title {
+  color: #f1f5f9;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.filter-group {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-subtitle {
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.radio-label, .checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #cbd5e1;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.admin-products-main {
+  flex-grow: 1;
+}
+
+.main-title {
+  color: #f1f5f9;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.admin-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.admin-product-card {
+  background-color: #1e2330;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-image-area {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: white; /* Maintain white background for products */
+  padding: 16px;
+}
+
+.product-img {
+  object-fit: contain;
+  padding: 16px;
+}
+
+.product-info-area {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.prod-name {
+  color: #f1f5f9;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.prod-desc {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+.prod-pricing {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.current-price {
+  color: #f1f5f9;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.old-price {
+  color: #ef4444;
+  text-decoration: line-through;
+  font-size: 13px;
+}
+
+.discount {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.btn-outline-warning {
+  background: transparent;
+  color: #f59e0b;
+  border: 1px solid #f59e0b;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: auto;
+}
+
+.btn-outline-warning:hover {
+  background: rgba(245, 158, 11, 0.1);
+}

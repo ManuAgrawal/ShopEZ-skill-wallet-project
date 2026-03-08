@@ -1,0 +1,141 @@
+.admin-frame {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.admin-page-title {
+  color: #60a5fa; /* A subtle blue to match the mockup's title color */
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-order-card {
+  background-color: #1e2330;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  gap: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.order-image-box {
+  width: 90px;
+  height: 90px;
+  position: relative;
+  background: white; /* Maintain white background for product images */
+  border-radius: 4px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.order-img {
+  object-fit: contain;
+  padding: 8px;
+}
+
+.order-details-pane {
+  flex-grow: 1;
+}
+
+.order-item-title {
+  color: #60a5fa;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.order-item-desc {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.order-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.order-meta-row.mb-2 {
+  margin-bottom: 8px;
+}
+
+.order-meta-row.mb-4 {
+  margin-bottom: 16px;
+}
+
+.label {
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.order-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.status-text {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.status-update-form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-select {
+  background-color: white;
+  color: #333;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.btn-primary-small {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-primary-small:hover {
+  opacity: 0.9;
+}
+
+.btn-danger-small {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-danger-small:hover {
+  opacity: 0.9;
+}

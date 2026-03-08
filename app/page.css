@@ -1,0 +1,75 @@
+.home-container {
+  min-height: calc(100vh - 72px);
+  padding: 32px 0;
+}
+
+.shadow-container {
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 40px -10px rgba(0,0,0,0.15); /* Large softer shadow like mock */
+  padding: 0;
+  overflow: hidden;
+}
+
+.banner-wrapper {
+  width: 100%;
+  aspect-ratio: 21/9;
+  max-height: 400px;
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-placeholder {
+  width: 100%;
+  height: 100%;
+  background-image: url('https://img.freepik.com/free-vector/gradient-super-sale-background_23-2149021200.jpg?w=1200');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 10%;
+}
+
+.banner-content {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-lg);
+  max-width: 400px;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.banner-sub {
+  color: var(--danger);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.banner-title {
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 800;
+  color: var(--foreground);
+  margin-bottom: 24px;
+}
+
+.banner-btn {
+  background: var(--foreground);
+  color: white;
+  padding: 12px 32px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: var(--radius-full);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.banner-btn:hover {
+  transform: translateY(-2px);
+  background: #000;
+}
