@@ -2,34 +2,15 @@
 
 import { ShoppingCart, Heart, Share2, ShieldCheck, Truck, RotateCcw } from 'lucide-react';
 import { useState } from 'react';
+import { useParams } from 'next/navigation';
 import { useCart } from '@/context/CartContext';
+import { dummyProducts } from '@/lib/data';
 import './product.css';
 
-// Re-using dummy product, in real app fetch by ID
-const product = {
-  id: 'p1',
-  title: 'Sony WH-1000XM5 Wireless Noise Canceling Headphones',
-  category: 'Electronics',
-  price: 29990,
-  originalPrice: 34990,
-  description: 'Industry-leading noise cancellation. Two processors control 8 microphones for unprecedented noise cancellation. With Auto NC Optimizer, noise canceling is automatically optimized based on your wearing conditions and environment.',
-  features: [
-    'Magnificent Sound, engineered to perfection with the new Integrated Processor V1',
-    'Crystal clear hands-free calling with 4 beamforming microphones',
-    'Up to 30-hour battery life with quick charging',
-    'Ultra-comfortable, lightweight design with soft fit leather'
-  ],
-  image: 'https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800&h=800&fit=crop',
-  images: [
-    'https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800&h=800&fit=crop',
-    'https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&h=800&fit=crop',
-    'https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?w=800&h=800&fit=crop'
-  ],
-  rating: 4.8,
-  reviews: 1245
-};
+export default function ProductDetailsPage() {
+  const params = useParams();
+  const product = dummyProducts.find(p => p.id === params?.id) || dummyProducts[0];
 
-export default function ProductDetailsPage({ params }) {
   const { addToCart } = useCart();
   const [quantity, setQuantity] = useState(1);
   const [isAdded, setIsAdded] = useState(false);

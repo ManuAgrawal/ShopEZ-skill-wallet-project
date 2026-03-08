@@ -1,6 +1,7 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { CartProvider } from '@/context/CartContext';
+import { CheckoutProvider } from '@/context/CheckoutContext';
 import './globals.css';
 
 export const metadata = {
@@ -13,9 +14,11 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <CartProvider>
-          <Navbar />
-          {children}
-          <Footer />
+          <CheckoutProvider>
+            <Navbar />
+            {children}
+            <Footer />
+          </CheckoutProvider>
         </CartProvider>
       </body>
     </html>

@@ -25,10 +25,14 @@ export default function Navbar() {
   return (
     <nav className="navbar">
       <div className="navbar-container container">
-        {/* Logo */}
-        <Link href="/" className="navbar-logo">
-          ShopEZ
-        </Link>
+        <div className="navbar-logo-group" style={{ display: 'flex', alignItems: 'center', gap: '2rem' }}>
+          <Link href="/" className="navbar-logo">
+            ShopEZ
+          </Link>
+          <Link href="/" className="navbar-link" style={{ textDecoration: 'none', color: '#111827', fontWeight: 500 }}>
+            Home
+          </Link>
+        </div>
         
         {/* Search Bar */}
         <div className="navbar-search">
@@ -56,6 +60,9 @@ export default function Navbar() {
                
                {showDropdown && (
                  <div className="user-dropdown">
+                   <Link href="/profile" className="dropdown-action-btn" style={{ display: 'block', padding: '0.75rem 1rem', textDecoration: 'none', color: '#374151' }} onMouseOver={(e) => e.target.style.backgroundColor='#f3f4f6'} onMouseOut={(e) => e.target.style.backgroundColor='transparent'}>
+                     My Orders
+                   </Link>
                    <button onClick={handleLogout} className="logout-action-btn">
                      Logout
                    </button>

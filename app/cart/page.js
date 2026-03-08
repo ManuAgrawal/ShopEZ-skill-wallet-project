@@ -91,7 +91,9 @@ export default function CartPage() {
               <span className="summary-value">₹ {finalPrice}</span>
             </div>
 
-            <button className="checkout-btn">Place order</button>
+            <Link href="/checkout/address" className="checkout-btn" style={{ display: 'block', textAlign: 'center', textDecoration: 'none' }}>
+              Place order
+            </Link>
           </div>
         </div>
         
