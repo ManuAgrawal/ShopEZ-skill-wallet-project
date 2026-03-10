@@ -7,7 +7,7 @@ import { dummyProducts } from '@/lib/data';
 export default function Home() {
   return (
     <main className="home-container">
-      <div className="container shadow-container">
+      <div className="home-content-wrapper shadow-container">
         {/* Banner Placeholder */}
         <div className="banner-wrapper">
           <div className="banner-placeholder">

@@ -1,6 +1,6 @@
 .home-container {
   min-height: calc(100vh - 72px);
-  padding: 32px 0;
+  padding: 0;
 }
 
 .shadow-container {
@@ -72,4 +72,28 @@
 .banner-btn:hover {
   transform: translateY(-2px);
   background: #000;
+}
+
+.home-content-wrapper {
+  background: white;
+  margin-bottom: 32px;
+}
+
+.home-products-section {
+  padding: 48px 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
 }
